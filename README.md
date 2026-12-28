@@ -12,6 +12,7 @@ This project uses the Healthcare Stroke Dataset to build a high-sensitivity stro
 
 ## Repository Structure
 
+```text
 .
 ├── models/
 │   └── xgboot_stroke/
@@ -25,10 +26,11 @@ This project uses the Healthcare Stroke Dataset to build a high-sensitivity stro
 ├── log/
 │   └── evaluation_log.csv           # Evaluation metrics & drift log
 ├── sample_data.xlsx                 # Template for user input
-├── p_strock_predict_pipe.py              # Main prediction & logging script
+├── p_strock_predict_pipe.py         # Main prediction & logging script
+├── p_strock_predict.ipynb           # The process file on EDA, statistical testing, preprocessing, training model 
 └── README.md
 
-
+```
 ---
 
 ## Dataset
