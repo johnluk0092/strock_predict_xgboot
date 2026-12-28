@@ -74,6 +74,46 @@ Logistic Regression (`statsmodels`) was used to check the effect of `hypertensio
 
 ---
 
+## Final Evaluation Results
+
+The model was evaluated on the test set using the tuned threshold **0.05** to maximize Stroke Recall.
+
+### Confusion Matrix
+
+| | Predicted No Stroke (0) | Predicted Stroke (1) |
+|---|---:|---:|
+| **Actual No Stroke (0)** | TN = 613 | FP = 566 |
+| **Actual Stroke (1)** | FN = 3 | TP = 46 |
+
+### Classification Metrics
+
+| Metric | Score | Meaning |
+|---|---:|---|
+| **Accuracy** | 0.537 | Overall correctness (low because we accept many false alarms) |
+| **Precision** | 0.075 (7.5%) | Of predicted strokes, 7.5% were actual strokes |
+| **Recall (Stroke)** | **0.939 (93.9%)** | Caught 46 out of 49 actual stroke patients |
+| **F1 Score** | 0.139 | Harmonic mean of precision and recall |
+
+### Metric Formulas
+
+- **Accuracy** = \(\frac{TP + TN}{TP + TN + FP + FN}\)
+- **Precision** = \(\frac{TP}{TP + FP}\)
+- **Recall** = \(\frac{TP}{TP + FN}\)
+- **F1 Score** = \(2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}}\)
+
+### K-Fold Cross-Validation (Default Threshold 0.50)
+
+*(Note: Standard `cross_validate` uses default 0.50 threshold)*
+
+| Metric | Mean ± Std |
+|---|---:|
+| Accuracy | 0.8682 ± 0.0139 |
+| Precision | 0.1493 ± 0.0198 |
+| Recall | 0.4451 ± 0.0823 |
+| F1 | 0.2227 ± 0.0293 |
+
+---
+
 ## How to Use (Prediction Pipeline)
 
 ### 1. Install dependencies
