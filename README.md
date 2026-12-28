@@ -12,19 +12,20 @@ This project uses the Healthcare Stroke Dataset to build a high-sensitivity stro
 
 ## Repository Structure
 
+.
 ├── models/
-│ └── xgboot_stroke/
-│ ├── stroke_model.pkl
-│ ├── column_transformer.pkl
-│ ├── scaler.pkl
-│ └── threshold.pkl
-├── test/ # Saved prediction outputs (<date>_<filename>.csv)
-├── log/
-│ └── evaluation_log.csv # Evaluation metrics & drift log
+│   └── xgboot_stroke/
+│       ├── stroke_model.pkl
+│       ├── column_transformer.pkl
+│       ├── scaler.pkl
+│       └── threshold.pkl
 ├── dataset/
-│ └── healthcare-dataset-stroke-data.csv
-├── sample_data.csv # 10-column template for prediction
-├── predict_pipeline.py # Main prediction & logging script
+│   └── healthcare-dataset-stroke-data.csv
+├── test/
+├── log/
+│   └── evaluation_log.csv           # Evaluation metrics & drift log
+├── sample_data.xlsx                 # Template for user input
+├── p_strock_predict_pipe.py              # Main prediction & logging script
 └── README.md
 
 
