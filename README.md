@@ -108,10 +108,10 @@ The model was evaluated on the test set using the tuned threshold **0.05** to ma
 
 | Metric | Mean ± Std |
 |---|---:|
-| Accuracy | 0.8682 ± 0.0139 |
-| Precision | 0.1493 ± 0.0198 |
-| Recall | 0.4451 ± 0.0823 |
-| F1 | 0.2227 ± 0.0293 |
+| Accuracy | 0.5537 ± 0.0091 |
+| Precision | 0.0804 ± 0.0020 |
+| Recall | **0.9089 ± 0.0284** |
+| F1 | 0.1478 ± 0.0036 |
 
 ---
 
