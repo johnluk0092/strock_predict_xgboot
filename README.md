@@ -94,12 +94,13 @@ The model was evaluated on the test set using the tuned threshold **0.05** to ma
 | **Recall (Stroke)** | **0.939 (93.9%)** | Caught 46 out of 49 actual stroke patients |
 | **F1 Score** | 0.139 | Harmonic mean of precision and recall |
 
+
 ### Metric Formulas
 
-- **Accuracy** = \(\frac{TP + TN}{TP + TN + FP + FN}\)
-- **Precision** = \(\frac{TP}{TP + FP}\)
-- **Recall** = \(\frac{TP}{TP + FN}\)
-- **F1 Score** = \(2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}}\)
+- **Accuracy** = $$\frac{TP + TN}{TP + TN + FP + FN}$$
+- **Precision** = $$\frac{TP}{TP + FP}$$
+- **Recall** = $$\frac{TP}{TP + FN}$$
+- **F1 Score** = $$2 \times \frac{\text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}}$$
 
 ### K-Fold Cross-Validation (Default Threshold 0.50)
 
