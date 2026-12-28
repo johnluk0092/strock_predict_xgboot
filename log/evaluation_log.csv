@@ -1,0 +1,2 @@
+file_name,TP,FP,TN,FN,accuracy,precision,recall,F1,date,mean_stroke_prob
+2026-12-28_22-11-17_sample_data.csv,2,1,1,0,0.75,0.6666666666666666,1.0,0.8,2026-12-28_22-11-17,0.3918673098087311

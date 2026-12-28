@@ -1,0 +1,5 @@
+gender,age,hypertension,heart_disease,ever_married,work_type,Residence_type,avg_glucose_level,bmi,smoking_status,stroke_probability,predicted_stroke
+Male,80,0,1,Yes,Private,Rural,105.92,32.5,never smoked,0.79665625,1
+Female,49,0,0,Yes,Private,Urban,171.23,34.4,smokes,0.6333197,1
+Female,35,0,0,Yes,Self-employed,Rural,82.99,30.6,never smoked,0.026418675,0
+Male,51,0,0,Yes,Private,Rural,166.29,25.6,formerly smoked,0.11107457,1
